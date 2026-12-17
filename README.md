@@ -24,8 +24,8 @@ Buka `app.py`, isi NAMA, NIM, KELAS, KELOMPOK di bagian atas.
 5. Klik **Deploy**, tunggu sampai selesai, lalu salin link-nya.
 
 ## Format jawaban UAS
-    NAMA       : ...
-    NIM        : ...
-    KODE KELAS : ...
+    NAMA       : Siti Robiah Adawiyah
+    NIM        : 241011401877
+    KODE KELAS : 05TPLK004
     DATASET    : WISCONSIN BREAST CANCER (DIAGNOSTIC)
     LINK       : https://....streamlit.app/
