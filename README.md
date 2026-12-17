@@ -1,3 +1,6 @@
+Siti Robiah Adawiyah 
+241011401877
+
 # Klasifikasi Kanker Payudara (Breast Cancer Wisconsin)
 Aplikasi Streamlit: dataset, EDA, preprocessing, model Random Forest, evaluasi, dan prediksi.
 
